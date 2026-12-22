@@ -1,0 +1,29 @@
+name: Update follower counts
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: followers
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Get the last saved counts
+        run: git fetch --depth 1 origin data && git show FETCH_HEAD:followers.json > followers.json || rm -f followers.json
+      - name: Read the counts
+        env:
+          PAGE_1_KEY: ${{ secrets.PAGE_1_KEY }}
+          PAGE_2_KEY: ${{ secrets.PAGE_2_KEY }}
+          PAGE_3_KEY: ${{ secrets.PAGE_3_KEY }}
+        run: node .github/followers.mjs
+      - name: Save them on the data branch
+        run: |
+          [ -f followers.json ] || exit 0
+          mkdir ../data && cp followers.json ../data/ && git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch --orphan data-new && cp ../data/followers.json . && git add followers.json && git commit -qm "Update follower counts" && git push -qf origin HEAD:refs/heads/data
+      - name: Report a key that stopped working
+        run: '[ ! -f broken ]'

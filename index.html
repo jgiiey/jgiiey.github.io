@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jgiiey, video editor</title>
+<meta name="claude:search" content="A dark grey, professional portfolio website for Jgiiey, a video editor offering AI video editing and clipping in the entertainment niche. Visitors see follower counts of pages the editor works on, read an introduction, watch sample videos, read about the services and find contact details. Opens on the editor's name above the words Clipping and AI Video, filling the screen and cut into slices by a navy blue playhead that visitors can scrub. Also a showreel site or editor's homepage.">
+<meta name="description" content="Jgiiey is a video editor offering AI video editing and clipping for entertainment creators, streamers, podcasts and shows.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://jgiiey.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jgiiey.github.io/">
+<meta property="og:title" content="Jgiiey, video editor">
+<meta property="og:description" content="AI video editing and clipping for entertainment creators, streamers, podcasts and shows.">
+<meta property="og:image" content="https://jgiiey.github.io/images/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero" id="top">
+  <header class="band">
+    <nav aria-label="Main"><a href="#intro">Intro</a><a href="#work">Samples</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  </header>
+  <div id="stage"><canvas id="cut" aria-hidden="true"></canvas><button id="pause" type="button" aria-label="Pause motion"></button></div>
+  <div class="intro band">
+    <h1>Hi, I'm Jgiiey. I'm a video editor.</h1>
+    <a class="btn" href="#contact">Let's work together</a>
+  </div>
+</div>
+
+<main>
+<section id="proof" class="band">
+  <h2><span id="total">160K</span> combined followers on the pages I work on</h2>
+  <ul>
+    <li><img src="images/page-1.jpg" width="828" height="560" alt=""><p><b>118K</b> followers</p></li>
+    <li><img src="images/page-2.jpg" width="828" height="560" alt=""><p><b>32K</b> followers</p></li>
+    <li><img src="images/page-3.jpg" width="828" height="560" alt=""><p><b>10K</b> followers</p></li>
+  </ul>
+</section>
+
+<section id="intro" class="band">
+  <h2>Introduction</h2>
+  <div>
+    <p class="lead">I turn AI-generated scenes into finished entertainment videos, and cut long recordings into short clips people want to share.</p>
+    <p>I make vertical videos for TikTok, Reels and Shorts. Scroll down and you'll find a bit of everything: AI drama, recipes, remedies, home tips, podcast moments and lifestyle edits.</p>
+    <p>Got an idea? Send me a message and let's work on it together. You'll be talking to me the whole way, from your first hello to the finished video.</p>
+    <h3 id="niches">AI video niches I work in</h3>
+    <ul class="folders" aria-labelledby="niches">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>AI drama</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Home tips and 3D home tips</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Remedies</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Fitness</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Cooking</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Geo</li>
+    </ul>
+    <h3 id="clipped">Creators and brands I make clips of</h3>
+    <ul class="folders" id="clips" aria-labelledby="clipped">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>MrBeast</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Jake Paul</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>David Dobrik</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Airrack</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>MLB</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Polymarket</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Boxabl</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Enhanced Games</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Shark</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Mike</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Zach</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Bloom</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Trimz</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Jason</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Malek</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Nana</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Scene Society</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Logan</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Onyx</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>Lacy</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>SETRADINGX</li>
+      <li hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M10 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-8z"/></svg>JWaller</li>
+    </ul>
+    <button id="more" type="button" aria-expanded="false" aria-controls="clips">Show all 22</button>
+    <p class="ask">Want to see more samples? Contact me by email at <a class="gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=geooegbusiness@gmail.com" target="_blank" rel="noopener">geooegbusiness@gmail.com</a></p>
+  </div>
+</section>
+
+<section id="work" class="band">
+  <h2>Sample videos</h2>
+  <div id="grid"></div>
+  <div id="empty"><p>New work is being added here soon.</p><a href="#contact">Ask for recent samples</a></div>
+</section>
+
+<section id="services" class="band">
+  <h2>Services</h2>
+  <dl>
+    <div><dt>AI video editing</dt><dd>I take AI-generated scenes and edit them into finished entertainment videos, handling the story, pacing, captions and final look.</dd></div>
+    <div><dt>Clipping</dt><dd>I go through your long videos, streams, podcasts or shows, find the moments that stand on their own, and cut them into short vertical clips with captions for TikTok, Reels and Shorts.</dd></div>
+  </dl>
+</section>
+
+<section id="contact" class="band">
+  <div>
+    <h2>Want to get started? Email me!</h2>
+    <p class="invite">Send me your footage, a link, or even just a rough idea. Tell me what you have in mind and we'll turn it into something people want to watch.</p>
+    <a class="mail" href="mailto:geooegbusiness@gmail.com">geooegbusiness@gmail.com</a>
+    <div class="ways">
+      <a id="gmail" class="btn gmail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=geooegbusiness@gmail.com" target="_blank" rel="noopener"><svg viewBox="52 42 88 66" aria-hidden="true"><path fill="#4285f4" d="M58 108h14V74L52 59v43c0 3.32 2.69 6 6 6"/><path fill="#34a853" d="M120 108h14c3.32 0 6-2.69 6-6V59l-20 15"/><path fill="#fbbc04" d="M120 48v26l20-15v-8c0-7.42-8.47-11.65-14.4-7.2"/><path fill="#ea4335" d="M72 74V48l24 18 24-18v26L96 92"/><path fill="#c5221f" d="M52 51v8l20 15V48l-5.6-4.2c-5.94-4.45-14.4-.22-14.4 7.2"/></svg>Write in Gmail</a>
+      <button id="copy" class="btn" type="button">Copy email</button>
+    </div>
+  </div>
+  <div>
+    <h3>Useful to include</h3>
+    <ul><li>Whether you need AI video editing, clipping or both</li><li>A link to your channel or footage</li><li>How many videos or clips you need, and how often</li><li>Where they will be posted</li><li>A link to an edit you like</li></ul>
+  </div>
+</section>
+</main>
+<footer class="band"><span>Jgiiey, video editor</span><a href="#top">Back to top</a></footer>
+
+<dialog id="player">
+  <div id="frame"></div>
+  <div class="bar"><button id="close" type="button">Close</button></div>
+</dialog>
+
+<script src="projects.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
